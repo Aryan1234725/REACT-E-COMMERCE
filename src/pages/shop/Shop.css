@@ -1,0 +1,28 @@
+.shop {
+  min-height: 100vh;
+  background: rgb(20,25,29);
+  padding: 40px;
+  color: white;
+}
+
+.product-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 30px;
+}
+
+@media (max-width: 900px) {
+  .product-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 600px) {
+  .product-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+.no-result {
+  font-size: 22px;
+}

@@ -1,0 +1,65 @@
+.nav {
+  width: 100%;
+}
+
+.top-nav {
+  height: 90px;
+  background: rgb(25,29,33);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 30px;
+}
+
+.logo {
+  color: white;
+  font-size: 28px;
+  text-decoration: none;
+}
+
+.search-box {
+  width: 50%;
+  display: flex;
+  background: white;
+  border-radius: 20px;
+  overflow: hidden;
+}
+
+.search-box input {
+  width: 80%;
+  padding: 10px;
+  border: none;
+  outline: none;
+}
+
+.search-box button {
+  width: 20%;
+  border: none;
+  background: white;
+  font-size: 22px;
+}
+
+.cart-box {
+  position: relative;
+  color: white;
+}
+
+.cart-box span {
+  position: absolute;
+  top: -10px;
+  right: -10px;
+}
+
+.bottom-nav {
+  height: 50px;
+  background: rgb(38,45,51);
+  display: flex;
+  gap: 20px;
+  align-items: center;
+  justify-content: center;
+}
+
+.bottom-nav a {
+  color: white;
+  text-decoration: none;
+}
